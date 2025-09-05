@@ -1,0 +1,38 @@
+{
+  "name": "youtube-rag-analyzer",
+  "version": "1.0.0",
+  "description": "A comprehensive YouTube video analyzer using Google Gemini AI with RAG pipeline integration",
+  "main": "src/analyzeVideos.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node src/analyzeVideos.ts",
+    "dev": "npx ts-node src/analyzeVideos.ts",
+    "analyze": "ts-node src/analyzeVideos.ts",
+    "analyze-ardhisasa": "ts-node src/ardhisasaVideoFinder.ts",
+    "demo-ardhisasa": "ts-node src/demoArdhisasaAnalysis.ts",
+    "rag-setup": "python rag_pipeline/setup.py",
+    "web-ui": "streamlit run rag_pipeline/web_ui.py --server.port=${PORT:-8501} --server.address=0.0.0.0",
+    "railway-start": "streamlit run rag_pipeline/web_ui.py --server.port=$PORT --server.address=0.0.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "keywords": ["youtube", "ai", "gemini", "rag", "streamlit", "video-analysis"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/genai": "^1.10.0",
+    "dotenv": "^17.2.0",
+    "node-fetch": "^3.3.2",
+    "youtube-sr": "^4.3.12",
+    "youtubei": "^1.7.0",
+    "ytdl-core": "^4.11.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
