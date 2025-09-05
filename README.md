@@ -47,7 +47,7 @@ This tool is designed to analyze YouTube videos from any channel or source to ex
    - Copy your Gemini API key from `GEMINI_API_KEY.env` 
    - Create a `.env` file in the root directory:
    ```bash
-   echo "GEMINI_API_KEY=AIzaSyCKd2N9iiqxqxna3OUSefcPZTMGc_aGdtc" > .env
+   echo "GEMINI_API_KEY=your_actual_gemini_api_key_here" > .env
    ```
 
 ## 🔧 Configuration
@@ -56,7 +56,7 @@ This tool is designed to analyze YouTube videos from any channel or source to ex
 
 The application uses Google's Gemini API. The API key is automatically detected if set as either `GEMINI_API_KEY` or `GOOGLE_API_KEY` environment variables.
 
-**Current API Key**: `AIzaSyCKd2N9iiqxqxna3OUSefcPZTMGc_aGdtc`
+**Note**: Replace `your_actual_gemini_api_key_here` with your real API key from Google AI Studio.
 
 ### Model Configuration
 

@@ -38,7 +38,7 @@ I have successfully transformed your YouTube video analyzer from an Ardhisasa-sp
    pip install -r rag_pipeline/requirements.txt
    
    # Set API key in .env file
-   echo "GEMINI_API_KEY=your_key_here" > .env
+   echo "GEMINI_API_KEY=your_actual_gemini_api_key_here" > .env
    ```
 
 2. **Analyze Videos**:
